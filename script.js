@@ -95,35 +95,77 @@ try {
 }
 applyLang(savedLang);
 
-// Marca no menu a seção que está na tela
+// Exibe uma página por vez e mantém o menu sincronizado com o endereço.
 const sections = document.querySelectorAll(".section");
 const links = document.querySelectorAll(".nav-link");
+const pageIds = new Set(Array.from(sections, (section) => section.id));
+const content = document.querySelector(".content");
 
-const setActiveLink = (id) => {
+const setActivePage = (id) => {
+  const activeId = pageIds.has(id) ? id : "sobre";
+
+  sections.forEach((section) => {
+    section.hidden = section.id !== activeId;
+    if (!section.hidden) section.scrollTop = 0;
+  });
+  if (content) content.scrollTop = 0;
+
   links.forEach((link) => {
-    const isActive = link.getAttribute("href") === `#${id}`;
+    const isActive = link.getAttribute("href") === `#${activeId}`;
     link.classList.toggle("active", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
   });
 };
 
-links.forEach((link) => {
-  link.addEventListener("click", () => {
-    const targetId = link.getAttribute("href")?.replace("#", "");
-    if (targetId) setActiveLink(targetId);
+const syncPageWithAddress = () => setActivePage(window.location.hash.slice(1));
+
+window.addEventListener("hashchange", syncPageWithAddress);
+window.addEventListener("popstate", syncPageWithAddress);
+syncPageWithAddress();
+
+const projectsTrack = document.getElementById("projects-track");
+const previousProjectButton = document.querySelector('[data-carousel-direction="previous"]');
+const nextProjectButton = document.querySelector('[data-carousel-direction="next"]');
+
+if (projectsTrack && previousProjectButton && nextProjectButton) {
+  let updateFrame = 0;
+
+  const updateProjectControls = () => {
+    if (updateFrame) return;
+
+    updateFrame = window.requestAnimationFrame(() => {
+      updateFrame = 0;
+      const maxScroll = projectsTrack.scrollWidth - projectsTrack.clientWidth;
+      previousProjectButton.disabled = projectsTrack.scrollLeft <= 1;
+      nextProjectButton.disabled = maxScroll - projectsTrack.scrollLeft <= 1;
+    });
+  };
+
+  previousProjectButton.addEventListener("click", () => {
+    projectsTrack.scrollBy({
+      left: -projectsTrack.clientWidth * 0.85,
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
   });
-});
 
-const observer = new IntersectionObserver(
-  (entries) => {
-    const visibleEntry = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+  nextProjectButton.addEventListener("click", () => {
+    projectsTrack.scrollBy({
+      left: projectsTrack.clientWidth * 0.85,
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+    });
+  });
 
-    if (visibleEntry) {
-      setActiveLink(visibleEntry.target.id);
-    }
-  },
-  { rootMargin: "-20% 0px -45% 0px", threshold: [0.2, 0.5, 0.8] }
-);
+  projectsTrack.addEventListener("scroll", updateProjectControls, { passive: true });
+  window.addEventListener("resize", updateProjectControls);
+  window.addEventListener("hashchange", updateProjectControls);
 
-sections.forEach((section) => observer.observe(section));
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(updateProjectControls).observe(projectsTrack);
+  }
+
+  updateProjectControls();
+}

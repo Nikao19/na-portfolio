@@ -19,7 +19,7 @@
       rel="stylesheet"
     />
     <link rel="icon" href="icons/n.png" type="image/png" />
-    <link rel="stylesheet" href="styles.css?v=20261118" />
+    <link rel="stylesheet" href="styles.css?v=20261126-9" />
   </head>
   <body>
     <div id="bg" aria-hidden="true"></div>
@@ -38,101 +38,96 @@
       </div>
     </aside>
     <div class="spotlight" id="spotlight" aria-hidden="true"></div>
-    <a class="skip-link" href="#conteudo-principal" data-i18n="skip">Pular para o conteúdo</a>
+    <a class="skip-link" href="#sobre" data-i18n="skip">Pular para o conteúdo</a>
 
     <div class="layout">
       <!-- COLUNA ESQUERDA (fixa) -->
       <header class="sidebar">
         <div>
-          <h1 class="name"><a href="#sobre">Nicolas Alexandre</a></h1>
+          <h1 class="name"><a href="#sobre" aria-label="Nicolas Alexandre">NA.</a></h1>
           <h2 class="role" data-i18n="role">Desenvolvedor • Web Developer</h2>
           <nav class="nav" data-i18n-aria="nav.aria" aria-label="Navegação principal">
             <ul>
-              <li><a class="nav-link active" href="#sobre"><span class="nav-line"></span><span class="nav-text" data-i18n="nav.about">Sobre</span></a></li>
-              <li><a class="nav-link" href="#projetos"><span class="nav-line"></span><span class="nav-text" data-i18n="nav.projects">Projetos</span></a></li>
-              <li><a class="nav-link" href="#areas"><span class="nav-line"></span><span class="nav-text" data-i18n="nav.areas">Áreas</span></a></li>
-              <li><a class="nav-link" href="#tecnologias"><span class="nav-line"></span><span class="nav-text" data-i18n="nav.tech">Tecnologias</span></a></li>
-              <li><a class="nav-link" href="#contato"><span class="nav-line"></span><span class="nav-text" data-i18n="nav.contact">Contato</span></a></li>
+              <li><a class="nav-link active" href="#sobre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span class="nav-text" data-i18n="nav.about">Sobre</span></a></li>
+              <li><a class="nav-link" href="#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></svg><span class="nav-text" data-i18n="nav.projects">Projetos</span></a></li>
+              <li><a class="nav-link" href="#areas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4m-3-11-2 14"/></svg><span class="nav-text" data-i18n="nav.areas">Áreas</span></a></li>
+              <li><a class="nav-link" href="#tecnologias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span class="nav-text" data-i18n="nav.tech">Tecnologias</span></a></li>
+              <li><a class="nav-link" href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="nav-text" data-i18n="nav.contact">Contato</span></a></li>
             </ul>
           </nav>
-          <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
         </div>
-
-        <ul class="socials" aria-label="Redes sociais">
-          <li>
-            <a href="https://github.com/Nikao19" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/nicolasalexandresilva/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://wa.me/5544999899401" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zM20.52 3.45A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.88c0 2.09.55 4.13 1.59 5.94L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.68 1.45h.01c6.54 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.47-8.39z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="mailto:nicolas.alexandre.dev.pro@gmail.com" data-i18n-aria="mail.aria" aria-label="Enviar email">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            </a>
-          </li>
-        </ul>
+        <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
       </header>
 
-      <!-- COLUNA DIREITA (rola) -->
+      <!-- Conteúdo das páginas -->
       <main id="conteudo-principal" class="content">
-        <section id="sobre" class="section" aria-label="Sobre">
-          <h2 class="section-title" data-i18n="nav.about">Sobre</h2>
+        <section id="sobre" class="section section--hero" aria-label="Sobre">
+          <p class="hero-greeting" data-i18n="hero.greeting">Olá, eu sou</p>
+          <h2 class="hero-title"><span class="hero-first" data-i18n="hero.first">Nicolas</span> <span class="hero-last" data-i18n="hero.last">Alexandre</span></h2>
+          <p class="hero-role" data-i18n="role">Desenvolvedor • Web Developer</p>
           <p class="about-copy" data-i18n="about.text">Sobre</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#projetos"><span data-i18n="hero.projects">Ver meus projetos</span><span aria-hidden="true">→</span></a>
+            <a class="button button--secondary" href="#contato" data-i18n="hero.contact">Entre em contato</a>
+          </div>
         </section>
 
 
         <section id="projetos" class="section" aria-label="Projetos">
           <h2 class="section-title" data-i18n="nav.projects">Projetos</h2>
-          <ul class="cards">
-            <li>
-              <a class="card" href="https://nikao19.github.io/landing-page-barbearia-silva/" target="_blank" rel="noopener noreferrer" data-i18n-aria="proj.aria" aria-label="Ver projeto Landing Page Barbearia Silva">
-                <div class="card-status" data-i18n="proj.status">Concluído</div>
-                <div>
-                  <h3><span data-i18n="proj.title">Landing Page - Barbearia Silva</span> <span class="arrow">↗</span></h3>
-                  <p>
-                    Landing page fictícia desenvolvida para uma barbearia, com design moderno e sofisticado, apresentação dos serviços e foco em experiência do usuário e conversão.
-                  </p>
-                  <ul class="tags">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li data-i18n="proj.tag">Responsividade</li>
-                    <li>UI/UX</li>
-                  </ul>
-                </div>
-              </a>
-            </li>
-            <li>
-              <a class="card" href="https://teme-discipulado-virtual.pages.dev/" target="_blank" rel="noopener noreferrer" data-i18n-aria="proj2.aria" aria-label="Ver projeto TEME - Discipulado Virtual">
-                <div class="card-status" data-i18n="proj2.status">Em Desenvolvimento</div>
-                <div>
-                  <h3><span data-i18n="proj2.title">TEME - Discipulado Virtual</span> <span class="arrow">↗</span></h3>
-                  <p data-i18n="proj2.description">
-                    Plataforma de discipulado virtual desenvolvida para disponibilizar estudos bíblicos, devocionais e conteúdos educativos, com sistema de gerenciamento de publicações e navegação responsiva.
-                  </p>
-                  <ul class="tags">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li data-i18n="proj2.tag">Responsividade</li>
-                    <li>Node.js</li>
-                    <li>Cloudflare Pages</li>
-                    <li>Pages CMS</li>
-                  </ul>
-                </div>
-              </a>
-            </li>
-
+          <div class="projects-carousel">
+            <div class="projects-carousel__controls">
+              <button class="projects-carousel__button" type="button" data-carousel-direction="previous" aria-controls="projects-track" data-i18n-aria="projects.previous" aria-label="Projeto anterior" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="projects-carousel__button" type="button" data-carousel-direction="next" aria-controls="projects-track" data-i18n-aria="projects.next" aria-label="Próximo projeto">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+            <ul class="projects-carousel__track" id="projects-track" role="region" data-i18n-aria="projects.track" aria-label="Carrossel de projetos" tabindex="0">
+              <li class="projects-carousel__slide">
+                <article class="card project-card">
+                  <div class="card-status" data-i18n="proj.status">Concluído</div>
+                  <div class="project-card__content">
+                    <h3 data-i18n="proj.title">Landing Page - Barbearia Silva</h3>
+                    <p data-i18n="proj.description">Landing page fictícia desenvolvida para uma barbearia, com design moderno e sofisticado, apresentação dos serviços e foco em experiência do usuário e conversão.</p>
+                    <ul class="tags">
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>JavaScript</li>
+                      <li data-i18n="proj.tag">Responsividade</li>
+                      <li>UI/UX</li>
+                    </ul>
+                  </div>
+                  <div class="project-card__actions">
+                    <a class="button button--primary" href="https://nikao19.github.io/landing-page-barbearia-silva/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">Acessar projeto</span><span aria-hidden="true">↗</span></a>
+                    <a class="button button--secondary" href="https://github.com/Nikao19/landing-page-barbearia-silva" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.repository">Repositório</span><span aria-hidden="true">↗</span></a>
+                  </div>
+                </article>
+              </li>
+              <li class="projects-carousel__slide">
+                <article class="card project-card">
+                  <div class="card-status" data-i18n="proj2.status">Em Desenvolvimento</div>
+                  <div class="project-card__content">
+                    <h3 data-i18n="proj2.title">TEME - Discipulado Virtual</h3>
+                    <p data-i18n="proj2.description">Plataforma de discipulado virtual desenvolvida para disponibilizar estudos bíblicos, devocionais e conteúdos educativos, com sistema de gerenciamento de publicações e navegação responsiva.</p>
+                    <ul class="tags">
+                      <li>HTML</li>
+                      <li>CSS</li>
+                      <li>JavaScript</li>
+                      <li data-i18n="proj2.tag">Responsividade</li>
+                      <li>Node.js</li>
+                      <li>Cloudflare Pages</li>
+                      <li>Pages CMS</li>
+                    </ul>
+                  </div>
+                  <div class="project-card__actions">
+                    <a class="button button--primary" href="https://teme-discipulado-virtual.pages.dev/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">Acessar projeto</span><span aria-hidden="true">↗</span></a>
+                  </div>
+                </article>
+              </li>
           </ul>
+          </div>
         </section>
 
         <section id="areas" class="section" aria-label="Áreas de atuação">
@@ -148,28 +143,73 @@
         <section id="tecnologias" class="section" aria-label="Tecnologias">
           <h2 class="section-title" data-i18n="nav.tech">Tecnologias</h2>
           <div class="legend"><span data-i18n="legend.used">Já utilizei em projetos</span><span class="is-study" data-i18n="legend.study">Estudando</span></div>
-          <div class="card skills-card">
-            <div class="skill-group"><h3 data-i18n="t1">Front-end</h3><ul class="tags"><li class="used">HTML5</li><li class="used">CSS3</li><li class="used" data-i18n="tg.resp">Interfaces responsivas</li><li class="used" data-i18n="tg.a11y">Acessibilidade</li></ul></div>
-            <div class="skill-group"><h3 data-i18n="t2">Back-end</h3><ul class="tags"><li class="study">Java</li></ul></div>
-            <div class="skill-group"><h3 data-i18n="t3">Linguagens de programação</h3><ul class="tags"><li class="used">JavaScript</li><li class="study">Java</li></ul></div>
-            <div class="skill-group"><h3 data-i18n="t4">Ferramentas e infraestrutura</h3><ul class="tags"><li class="used" data-i18n="tg.git">Git e versionamento</li></ul></div>
+          <div class="areas technology-groups">
+            <div class="card area skill-group">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+              <h3 data-i18n="t1">Front-end</h3>
+              <ul class="tags"><li class="used">HTML5</li><li class="used">CSS3</li><li class="used" data-i18n="tg.resp">Interfaces responsivas</li><li class="used" data-i18n="tg.a11y">Acessibilidade</li></ul>
+            </div>
+            <div class="card area skill-group">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4m-3-11-2 14"/></svg>
+              <h3 data-i18n="t2">Back-end</h3>
+              <ul class="tags"><li class="study">Java</li></ul>
+            </div>
+            <div class="card area skill-group">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4"/></svg>
+              <h3 data-i18n="t3">Linguagens de programação</h3>
+              <ul class="tags"><li class="used">JavaScript</li><li class="study">Java</li></ul>
+            </div>
+            <div class="card area skill-group">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="4" r="2"/><circle cx="6" cy="20" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 6v12a3 3 0 0 0 3 3h1m-4-9a6 6 0 0 0 6-6h4"/></svg>
+              <h3 data-i18n="t4">Ferramentas e infraestrutura</h3>
+              <ul class="tags"><li class="used" data-i18n="tg.git">Git e versionamento</li><li class="used">Pages CMS</li></ul>
+            </div>
           </div>
         </section>
 
-        <section id="contato" class="section" aria-label="Contato">
+        <section id="contato" class="section contact-page" aria-label="Contato">
           <h2 class="section-title" data-i18n="nav.contact">Contato</h2>
-          <p data-i18n="contact.text">
+          <p class="contact-copy" data-i18n="contact.text">
             Está procurando um desenvolvedor para o seu time ou projeto? Me chame — respondo o mais rápido possível.
           </p>
-          <a class="button" href="mailto:nicolas.alexandre.dev.pro@gmail.com" data-i18n="contact.btn">Enviar e-mail</a>
+          <ul class="areas contact-methods" aria-label="Redes sociais">
+                <li>
+                  <a class="card area contact-card" href="https://github.com/Nikao19" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                    <h3>GitHub</h3>
+                    <p data-i18n="contact.github.text">Veja meus projetos e acompanhe meu código.</p>
+                  </a>
+                </li>
+                <li>
+                  <a class="card area contact-card" href="https://www.linkedin.com/in/nicolasalexandresilva/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                    <h3>LinkedIn</h3>
+                    <p data-i18n="contact.linkedin.text">Conecte-se comigo e acompanhe minha trajetória profissional.</p>
+                  </a>
+                </li>
+                <li>
+                  <a class="card area contact-card" href="https://wa.me/5544999899401" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zM20.52 3.45A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.88c0 2.09 0.55 4.13 1.59 5.94L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.68 1.45h.01c6.54 0 11.88-5.33 11.88-11.88c0-3.17-1.23-6.15-3.47-8.39z"/></svg>
+                    <h3>WhatsApp</h3>
+                    <p data-i18n="contact.whatsapp.text">Fale comigo diretamente por mensagem.</p>
+                  </a>
+                </li>
+                <li>
+                  <a class="card area contact-card" href="mailto:nicolas.alexandre.dev.pro@gmail.com" data-i18n-aria="mail.aria" aria-label="Enviar email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                    <h3 data-i18n="contact.email">E-mail</h3>
+                    <p data-i18n="contact.email.text">Envie uma mensagem para conversar sobre projetos e oportunidades.</p>
+                    <span class="contact-detail">nicolas.alexandre.dev.pro@gmail.com</span>
+                  </a>
+                </li>
+          </ul>
+          <footer class="footer">
+            <p data-i18n="footer">© 2026 Nicolas Alexandre. Todos os direitos reservados.</p>
+          </footer>
         </section>
-
-        <footer class="footer">
-          <p data-i18n="footer">© 2026 Nicolas Alexandre. Todos os direitos reservados.</p>
-        </footer>
       </main>
     </div>
-    <script src="i18n.js?v=20261118"></script>
-    <script src="script.js?v=20261118"></script>
+    <script src="i18n.js?v=20261126-3"></script>
+    <script src="script.js?v=20261126-1"></script>
   </body>
 </html>
