@@ -1,0 +1,12 @@
+{
+  "name": "na-portfolio",
+  "version": "2.0.0",
+  "description": "Portfólio futurista e interativo de Nicolas Alexandre",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/styles.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

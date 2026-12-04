@@ -3,232 +3,574 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nicolas Alexandre | Developer </title>
+    <title>Nicolas Alexandre | Creative &amp; Web Developer</title>
     <meta
       name="description"
-      content="Portfólio de Nicolas Alexandre, web developer e desenvolvedor de software com foco em projetos web, interfaces modernas e boas práticas."
+      content="Portfólio de Nicolas Alexandre — Estudante de Engenharia de Software e Desenvolvedor Web focado em interfaces modernas, interativas e responsivas."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Nicolas Alexandre | Web Developer & Desenvolvedor" />
-    <meta property="og:description" content="Projetos web, habilidades e contato profissional de Nicolas Alexandre." />
-    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:title" content="Nicolas Alexandre | Web Developer &amp; Software Engineering" />
+    <meta
+      property="og:description"
+      content="Projetos web, tecnologias, formação e contato profissional de Nicolas Alexandre."
+    />
+    <meta name="theme-color" content="#080B12" />
+    <link rel="icon" href="icons/n.png" type="image/png" />
+
+    <!-- Google Fonts: Space Grotesk & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" href="icons/n.png" type="image/png" />
-    <link rel="stylesheet" href="styles.css?v=20261126-9" />
+
+    <!-- Compiled Tailwind CSS -->
+    <link rel="stylesheet" href="dist/styles.css" />
   </head>
-  <body>
-    <div id="bg" aria-hidden="true"></div>
+  <body class="bg-bg text-text antialiased selection:bg-primary/30 selection:text-text">
+    <!-- Background grid discreto -->
+    <div class="fixed inset-0 tech-grid pointer-events-none z-0" aria-hidden="true"></div>
+    <div class="fixed inset-0 hero-glow pointer-events-none z-0" aria-hidden="true"></div>
 
-    <aside class="intro" id="intro" aria-label="Introdução" aria-live="polite">
-      <div class="intro__content">
-        <div class="intro__title" aria-label="Nicolas Alexandre">
-          <span class="tt__box" aria-hidden="true">
-            <span class="tt__ch" style="--i: 0">N</span><span class="tt__ch" style="--i: 1">I</span><span class="tt__ch" style="--i: 2">C</span><span class="tt__ch" style="--i: 3">O</span><span class="tt__ch" style="--i: 4">L</span><span class="tt__ch" style="--i: 5">A</span><span class="tt__ch" style="--i: 6">S</span>
-            <span class="tt__space" aria-hidden="true"></span>
-            <span class="tt__ch" style="--i: 7">A</span><span class="tt__ch" style="--i: 8">L</span><span class="tt__ch" style="--i: 9">E</span><span class="tt__ch" style="--i: 10">X</span><span class="tt__ch" style="--i: 11">A</span><span class="tt__ch" style="--i: 12">N</span><span class="tt__ch" style="--i: 13">D</span><span class="tt__ch" style="--i: 14">R</span><span class="tt__ch" style="--i: 15">E</span>
-          </span>
+    <!-- Skip link -->
+    <a
+      href="#hero"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary focus:text-white focus:font-medium"
+      data-i18n="skip"
+    >
+      Pular para o conteúdo
+    </a>
+
+    <!-- Navbar fixa -->
+    <header class="site-nav fixed top-0 inset-x-0 z-40 border-b border-transparent">
+      <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+        <a
+          href="#hero"
+          class="font-display text-xl font-bold tracking-tight text-text hover:text-primary transition-colors"
+          aria-label="Nicolas Alexandre — Início"
+        >
+          NA<span class="text-primary">.</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted" aria-label="Navegação principal">
+          <a href="#sobre" class="nav-link hover:text-text transition-colors" data-i18n="nav.about">Sobre</a>
+          <a href="#projetos" class="nav-link hover:text-text transition-colors" data-i18n="nav.projects">Projetos</a>
+          <a href="#tecnologias" class="nav-link hover:text-text transition-colors" data-i18n="nav.tech">Tecnologias</a>
+          <a href="#formacao" class="nav-link hover:text-text transition-colors" data-i18n="nav.timeline">Formação</a>
+          <a href="#contato" class="nav-link hover:text-text transition-colors" data-i18n="nav.contact">Contato</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <div
+            class="flex items-center gap-1.5 rounded-full border border-white/10 bg-surface/70 px-2.5 py-1 text-xs font-medium"
+            role="group"
+            aria-label="Idioma / Language"
+          >
+            <button
+              type="button"
+              data-lang="pt"
+              aria-pressed="true"
+              class="lang-btn px-1.5 py-0.5 rounded text-text transition-colors"
+            >
+              PT
+            </button>
+            <span class="text-muted/50" aria-hidden="true">/</span>
+            <button
+              type="button"
+              data-lang="en"
+              aria-pressed="false"
+              class="lang-btn px-1.5 py-0.5 rounded text-muted hover:text-text transition-colors"
+            >
+              EN
+            </button>
+          </div>
         </div>
-        <span class="intro__line" aria-hidden="true"></span>
-        <p class="intro__message" data-i18n="intro">Bem-vindo ao meu portfólio</p>
       </div>
-    </aside>
-    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
-    <a class="skip-link" href="#sobre" data-i18n="skip">Pular para o conteúdo</a>
+    </header>
 
-    <div class="layout">
-      <!-- COLUNA ESQUERDA (fixa) -->
-      <header class="sidebar">
-        <div>
-          <h1 class="name"><a href="#sobre" aria-label="Nicolas Alexandre">NA.</a></h1>
-          <h2 class="role" data-i18n="role">Desenvolvedor • Web Developer</h2>
-          <nav class="nav" data-i18n-aria="nav.aria" aria-label="Navegação principal">
-            <ul>
-              <li><a class="nav-link active" href="#sobre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span class="nav-text" data-i18n="nav.about">Sobre</span></a></li>
-              <li><a class="nav-link" href="#projetos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></svg><span class="nav-text" data-i18n="nav.projects">Projetos</span></a></li>
-              <li><a class="nav-link" href="#areas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4m-3-11-2 14"/></svg><span class="nav-text" data-i18n="nav.areas">Áreas</span></a></li>
-              <li><a class="nav-link" href="#tecnologias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span class="nav-text" data-i18n="nav.tech">Tecnologias</span></a></li>
-              <li><a class="nav-link" href="#contato"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="nav-text" data-i18n="nav.contact">Contato</span></a></li>
-            </ul>
-          </nav>
+    <main class="relative z-10">
+      <!-- 1. HERO -->
+      <section
+        id="hero"
+        class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden"
+        aria-label="Apresentação"
+      >
+        <div class="max-w-6xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div
+              class="hero-badge inline-flex items-center gap-2 rounded-full border border-primary/30 bg-surface/80 px-3.5 py-1.5 text-xs font-medium text-primary"
+            >
+              <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+              <span data-i18n="hero.badge">Engenharia de Software • Web Developer</span>
+            </div>
+
+            <h1 class="hero-title font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08]">
+              <span class="block text-muted text-lg sm:text-xl font-normal mb-2" data-i18n="hero.greeting">
+                Olá, eu sou
+              </span>
+              <span class="split-clip text-text">Nicolas Alexandre</span>
+            </h1>
+
+            <p class="hero-subtitle text-base sm:text-lg text-muted max-w-xl leading-relaxed" data-i18n="hero.subtitle">
+              Desenvolvedor Web e estudante de Engenharia de Software. Crio interfaces modernas, responsivas e
+              interativas — aberto a oportunidades como desenvolvedor júnior e projetos freelance.
+            </p>
+
+            <div class="hero-actions flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#projetos"
+                class="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/25 hover:bg-primary/90 hover:-translate-y-0.5 transition-colors"
+              >
+                <span data-i18n="hero.projects">Ver projetos</span>
+                <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#contato"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-surface/70 px-6 py-3 text-sm font-semibold text-text hover:border-primary/50 hover:text-primary hover:-translate-y-0.5 transition-colors"
+              >
+                <span data-i18n="hero.contact">Entre em contato</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Elemento visual tecnológico (Three.js) -->
+          <div class="lg:col-span-5 relative flex items-center justify-center">
+            <div class="relative w-full max-w-[420px] aspect-square rounded-3xl border border-white/10 bg-surface/30 backdrop-blur-sm overflow-hidden">
+              <canvas id="hero-canvas" class="w-full h-full block" aria-hidden="true"></canvas>
+              <div class="pointer-events-none absolute inset-x-4 bottom-4 flex items-center justify-between text-[11px] font-mono text-muted/80 border-t border-white/10 pt-2.5">
+                <span>NA // SYS.2026</span>
+                <span class="text-primary">INTERACTIVE_MESH</span>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-      </header>
+      </section>
 
-      <!-- Conteúdo das páginas -->
-      <main id="conteudo-principal" class="content">
-        <section id="sobre" class="section section--hero" aria-label="Sobre">
-          <p class="hero-greeting" data-i18n="hero.greeting">Olá, eu sou</p>
-          <h2 class="hero-title"><span class="hero-first" data-i18n="hero.first">Nicolas</span> <span class="hero-last" data-i18n="hero.last">Alexandre</span></h2>
-          <p class="hero-role" data-i18n="role">Desenvolvedor • Web Developer</p>
-          <p class="about-copy" data-i18n="about.text">Sobre</p>
-          <div class="hero-actions">
-            <a class="button button--primary" href="#projetos"><span data-i18n="hero.projects">Ver meus projetos</span><span aria-hidden="true">→</span></a>
-            <a class="button button--secondary" href="#contato" data-i18n="hero.contact">Entre em contato</a>
-          </div>
-        </section>
-
-
-        <section id="projetos" class="section" aria-label="Projetos">
-          <h2 class="section-title" data-i18n="nav.projects">Projetos</h2>
-          <div class="projects-carousel">
-            <div class="projects-carousel__controls">
-              <button class="projects-carousel__button" type="button" data-carousel-direction="previous" aria-controls="projects-track" data-i18n-aria="projects.previous" aria-label="Projeto anterior" disabled>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-              </button>
-              <button class="projects-carousel__button" type="button" data-carousel-direction="next" aria-controls="projects-track" data-i18n-aria="projects.next" aria-label="Próximo projeto">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-              </button>
+      <!-- 2. SOBRE MIM -->
+      <section id="sobre" class="py-24 sm:py-32 border-t border-white/5" aria-label="Sobre mim">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-4 space-y-3 reveal-block">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary" data-i18n="about.eyebrow">
+                Sobre mim
+              </p>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight" data-i18n="about.title">
+                Código limpo, interfaces vivas.
+              </h2>
             </div>
-            <ul class="projects-carousel__track" id="projects-track" role="region" data-i18n-aria="projects.track" aria-label="Carrossel de projetos" tabindex="0">
-              <li class="projects-carousel__slide">
-                <article class="card project-card">
-                  <div class="card-status" data-i18n="proj2.status">Em Desenvolvimento</div>
-                  <div class="project-card__content">
-                    <h3 data-i18n="proj2.title">TEME - Discipulado Virtual</h3>
-                    <p data-i18n="proj2.description">Plataforma de discipulado virtual desenvolvida para disponibilizar estudos bíblicos, devocionais e conteúdos educativos, com sistema de gerenciamento de publicações e navegação responsiva.</p>
-                    <ul class="tags">
-                      <li>HTML</li>
-                      <li>CSS</li>
-                      <li>JavaScript</li>
-                      <li data-i18n="proj2.tag">Responsividade</li>
-                      <li>Node.js</li>
-                      <li>Cloudflare Pages</li>
-                      <li>Pages CMS</li>
-                    </ul>
-                  </div>
-                  <div class="project-card__actions">
-                    <a class="button button--primary" href="https://teme-discipulado-virtual.pages.dev/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">Acessar projeto</span><span aria-hidden="true">↗</span></a>
-                  </div>
-                </article>
-              </li>
-              <li class="projects-carousel__slide">
-                <article class="card project-card">
-                  <div class="card-status" data-i18n="proj3.status">Concluído</div>
-                  <div class="project-card__content">
-                    <h3 data-i18n="proj3.title">Café Brasa - Landing Page</h3>
-                    <p data-i18n="proj3.description">Landing page para uma cafeteria, com cardápio, destaque para produtos da casa e apresentação da história do café em uma experiência visual acolhedora e responsiva.</p>
-                    <ul class="tags">
-                      <li>HTML</li>
-                      <li>CSS</li>
-                      <li>JavaScript</li>
-                      <li data-i18n="proj3.tag">Responsividade</li>
-                      <li>UI/UX</li>
-                    </ul>
-                  </div>
-                  <div class="project-card__actions">
-                    <a class="button button--primary" href="https://nikao19.github.io/cafe-brasa/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">Acessar projeto</span><span aria-hidden="true">↗</span></a>
-                  </div>
-                </article>
-              </li>
-              <li class="projects-carousel__slide">
-                <article class="card project-card">
-                  <div class="card-status" data-i18n="proj.status">Concluído</div>
-                  <div class="project-card__content">
-                    <h3 data-i18n="proj.title">Landing Page - Barbearia Silva</h3>
-                    <p data-i18n="proj.description">Landing page fictícia desenvolvida para uma barbearia, com design moderno e sofisticado, apresentação dos serviços e foco em experiência do usuário e conversão.</p>
-                    <ul class="tags">
-                      <li>HTML</li>
-                      <li>CSS</li>
-                      <li>JavaScript</li>
-                      <li data-i18n="proj.tag">Responsividade</li>
-                      <li>UI/UX</li>
-                    </ul>
-                  </div>
-                  <div class="project-card__actions">
-                    <a class="button button--primary" href="https://nikao19.github.io/landing-page-barbearia-silva/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">Acessar projeto</span><span aria-hidden="true">↗</span></a>
-                    <a class="button button--secondary" href="https://github.com/Nikao19/landing-page-barbearia-silva" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.repository">Repositório</span><span aria-hidden="true">↗</span></a>
-                  </div>
-                </article>
-              </li>
-          </ul>
-          </div>
-        </section>
 
-        <section id="areas" class="section" aria-label="Áreas de atuação">
-          <h2 class="section-title" data-i18n="areas.title">Áreas de atuação</h2>
-          <div class="areas">
-            <div class="card area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg><h3 data-i18n="a1.t">Desenvolvimento Web</h3><p data-i18n="a1.d"></p></div>
-            <div class="card area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><h3 data-i18n="a2.t">Desenvolvimento Back-end</h3><p data-i18n="a2.d"></p></div>
-            <div class="card area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="m7 11 10-5M7 13l10 5"/></svg><h3 data-i18n="a3.t">Sistemas e Integrações</h3><p data-i18n="a3.d"></p></div>
-            <div class="card area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M16 11h.01M18 14h.01"/></svg><h3 data-i18n="a4.t">Desenvolvimento de Jogos</h3><p data-i18n="a4.d"></p></div>
-          </div>
-        </section>
+            <div class="lg:col-span-8 space-y-6 reveal-block">
+              <p class="text-base sm:text-lg text-muted leading-relaxed" data-i18n="about.p1">
+                Sou estudante de Engenharia de Software, com interesse em desenvolvimento web, arquitetura de software e
+                desenvolvimento de jogos. Venho consolidando minhas habilidades por meio de projetos reais, estudo
+                contínuo e atenção aos detalhes de UI/UX.
+              </p>
+              <p class="text-base sm:text-lg text-muted leading-relaxed" data-i18n="about.p2">
+                Atualmente busco oportunidades profissionais como desenvolvedor júnior — incluindo atuação remota —
+                além de parcerias em projetos freelance que exijam interfaces rápidas, acessíveis e bem estruturadas.
+              </p>
 
-        <section id="tecnologias" class="section" aria-label="Tecnologias">
-          <h2 class="section-title" data-i18n="nav.tech">Tecnologias</h2>
-          <div class="legend"><span data-i18n="legend.used">Já utilizei em projetos</span><span class="is-study" data-i18n="legend.study">Estudando</span></div>
-          <div class="areas technology-groups">
-            <div class="card area skill-group">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
-              <h3 data-i18n="t1">Front-end</h3>
-              <ul class="tags"><li class="used">HTML5</li><li class="used">CSS3</li><li class="used" data-i18n="tg.resp">Interfaces responsivas</li><li class="used" data-i18n="tg.a11y">Acessibilidade</li></ul>
-            </div>
-            <div class="card area skill-group">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4m-3-11-2 14"/></svg>
-              <h3 data-i18n="t2">Back-end</h3>
-              <ul class="tags"><li class="study">Java</li></ul>
-            </div>
-            <div class="card area skill-group">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4m8-8 5 4-5 4"/></svg>
-              <h3 data-i18n="t3">Linguagens de programação</h3>
-              <ul class="tags"><li class="used">JavaScript</li><li class="study">Java</li></ul>
-            </div>
-            <div class="card area skill-group">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="4" r="2"/><circle cx="6" cy="20" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 6v12a3 3 0 0 0 3 3h1m-4-9a6 6 0 0 0 6-6h4"/></svg>
-              <h3 data-i18n="t4">Ferramentas e infraestrutura</h3>
-              <ul class="tags"><li class="used" data-i18n="tg.git">Git e versionamento</li><li class="used">Pages CMS</li></ul>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                <div class="glow-card rounded-2xl p-5">
+                  <i data-lucide="graduation-cap" class="w-5 h-5 text-primary mb-3"></i>
+                  <h3 class="font-display font-semibold text-sm text-text" data-i18n="about.c1.t">Formação</h3>
+                  <p class="text-xs text-muted mt-1" data-i18n="about.c1.d">Engenharia de Software</p>
+                </div>
+                <div class="glow-card rounded-2xl p-5">
+                  <i data-lucide="layers" class="w-5 h-5 text-primary mb-3"></i>
+                  <h3 class="font-display font-semibold text-sm text-text" data-i18n="about.c2.t">Foco Atual</h3>
+                  <p class="text-xs text-muted mt-1" data-i18n="about.c2.d">Front-end, UI/UX &amp; Java</p>
+                </div>
+                <div class="glow-card rounded-2xl p-5">
+                  <i data-lucide="briefcase" class="w-5 h-5 text-primary mb-3"></i>
+                  <h3 class="font-display font-semibold text-sm text-text" data-i18n="about.c3.t">Objetivo</h3>
+                  <p class="text-xs text-muted mt-1" data-i18n="about.c3.d">Dev Júnior &amp; Freelance</p>
+                </div>
+              </div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section id="contato" class="section contact-page" aria-label="Contato">
-          <h2 class="section-title" data-i18n="nav.contact">Contato</h2>
-          <p class="contact-copy" data-i18n="contact.text">
-            Está procurando um desenvolvedor para o seu time ou projeto? Me chame — respondo o mais rápido possível.
-          </p>
-          <ul class="areas contact-methods" aria-label="Redes sociais">
-                <li>
-                  <a class="card area contact-card" href="https://github.com/Nikao19" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-                    <h3>GitHub</h3>
-                    <p data-i18n="contact.github.text">Veja meus projetos e acompanhe meu código.</p>
+      <!-- 3. PROJETOS -->
+      <section id="projetos" class="py-24 sm:py-32 border-t border-white/5" aria-label="Projetos">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-14 reveal-block">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-2" data-i18n="projects.eyebrow">
+                Portfólio selecionado
+              </p>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight" data-i18n="projects.title">
+                Projetos em Destaque
+              </h2>
+            </div>
+            <p class="text-sm text-muted max-w-md" data-i18n="projects.subtitle">
+              Aplicações reais desenvolvidas com foco em responsividade, clareza visual e experiência do usuário.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Projeto 1: TEME -->
+            <article class="project-card glow-card rounded-3xl overflow-hidden flex flex-col">
+              <div class="relative aspect-[16/10] overflow-hidden bg-bg">
+                <img
+                  src="images/teme.jpg"
+                  alt="TEME - Discipulado Virtual"
+                  loading="lazy"
+                  class="project-image w-full h-full object-cover transition-transform duration-700 ease-out"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+                <span
+                  class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-bg/85 backdrop-blur-md border border-secundary/30 px-3 py-1 text-xs font-medium text-secundary"
+                  data-i18n="proj.teme.status"
+                >
+                  Em Desenvolvimento
+                </span>
+              </div>
+
+              <div class="p-7 flex-1 flex flex-col justify-between space-y-6">
+                <div class="space-y-3">
+                  <h3 class="font-display text-2xl font-bold text-text" data-i18n="proj.teme.title">
+                    TEME - Discipulado Virtual
+                  </h3>
+                  <p class="text-sm text-muted leading-relaxed" data-i18n="proj.teme.desc">
+                    Plataforma de discipulado virtual desenvolvida para disponibilizar estudos bíblicos, devocionais e
+                    conteúdos educativos, com sistema de gerenciamento de publicações e navegação responsiva.
+                  </p>
+                </div>
+
+                <div class="space-y-5">
+                  <ul class="flex flex-wrap gap-2 text-xs font-medium text-muted">
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">HTML</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">CSS</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">JavaScript</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">Node.js</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">Cloudflare Pages</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">Pages CMS</li>
+                  </ul>
+
+                  <a
+                    href="https://teme-discipulado-virtual.pages.dev/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-white transition-colors"
+                  >
+                    <span data-i18n="projects.visit">Acessar projeto</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                   </a>
-                </li>
-                <li>
-                  <a class="card area contact-card" href="https://www.linkedin.com/in/nicolasalexandresilva/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-                    <h3>LinkedIn</h3>
-                    <p data-i18n="contact.linkedin.text">Conecte-se comigo e acompanhe minha trajetória profissional.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Projeto 2: Café Brasa -->
+            <article class="project-card glow-card rounded-3xl overflow-hidden flex flex-col">
+              <div class="relative aspect-[16/10] overflow-hidden bg-bg">
+                <img
+                  src="images/cafe-brasa.jpg"
+                  alt="Café Brasa - Landing Page"
+                  loading="lazy"
+                  class="project-image w-full h-full object-cover transition-transform duration-700 ease-out"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+                <span
+                  class="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-bg/85 backdrop-blur-md border border-primary/40 px-3 py-1 text-xs font-medium text-primary"
+                  data-i18n="proj.cafe.status"
+                >
+                  Concluído
+                </span>
+              </div>
+
+              <div class="p-7 flex-1 flex flex-col justify-between space-y-6">
+                <div class="space-y-3">
+                  <h3 class="font-display text-2xl font-bold text-text" data-i18n="proj.cafe.title">
+                    Café Brasa - Landing Page
+                  </h3>
+                  <p class="text-sm text-muted leading-relaxed" data-i18n="proj.cafe.desc">
+                    Landing page para uma cafeteria, com cardápio, destaque para produtos da casa e apresentação da
+                    história do café em uma experiência visual acolhedora e responsiva.
+                  </p>
+                </div>
+
+                <div class="space-y-5">
+                  <ul class="flex flex-wrap gap-2 text-xs font-medium text-muted">
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">HTML</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">CSS</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">JavaScript</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1">UI/UX</li>
+                    <li class="rounded-lg bg-bg/80 border border-white/10 px-2.5 py-1" data-i18n="proj.resp">
+                      Responsividade
+                    </li>
+                  </ul>
+
+                  <a
+                    href="https://nikao19.github.io/cafe-brasa/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-white transition-colors"
+                  >
+                    <span data-i18n="projects.visit">Acessar projeto</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                   </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TECNOLOGIAS -->
+      <section id="tecnologias" class="py-24 sm:py-32 border-t border-white/5" aria-label="Tecnologias">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="mb-14 reveal-block">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-2" data-i18n="tech.eyebrow">
+              Stack &amp; Ferramentas
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight" data-i18n="tech.title">
+              Tecnologias
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Frontend -->
+            <div class="tech-group glow-card rounded-2xl p-6 space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="p-2.5 rounded-xl bg-primary/15 text-primary">
+                  <i data-lucide="layout" class="w-5 h-5"></i>
+                </span>
+                <h3 class="font-display font-semibold text-lg" data-i18n="tech.fe">Frontend</h3>
+              </div>
+              <ul class="space-y-3 text-sm text-muted">
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5" class="w-4 h-4" loading="lazy" />
+                  <span>HTML5</span>
                 </li>
-                <li>
-                  <a class="card area contact-card" href="https://wa.me/5544999899401" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zM20.52 3.45A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.88c0 2.09 0.55 4.13 1.59 5.94L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.68 1.45h.01c6.54 0 11.88-5.33 11.88-11.88c0-3.17-1.23-6.15-3.47-8.39z"/></svg>
-                    <h3>WhatsApp</h3>
-                    <p data-i18n="contact.whatsapp.text">Fale comigo diretamente por mensagem.</p>
-                  </a>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS3" class="w-4 h-4" loading="lazy" />
+                  <span>CSS3</span>
                 </li>
-                <li>
-                  <a class="card area contact-card" href="mailto:nicolas.alexandre.dev.pro@gmail.com" data-i18n-aria="mail.aria" aria-label="Enviar email">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-                    <h3 data-i18n="contact.email">E-mail</h3>
-                    <p data-i18n="contact.email.text">Envie uma mensagem para conversar sobre projetos e oportunidades.</p>
-                    <span class="contact-detail">nicolas.alexandre.dev.pro@gmail.com</span>
-                  </a>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" class="w-4 h-4" loading="lazy" />
+                  <span>JavaScript</span>
                 </li>
-          </ul>
-          <footer class="footer">
-            <p data-i18n="footer">© 2026 Nicolas Alexandre. Todos os direitos reservados.</p>
-          </footer>
-        </section>
-      </main>
-    </div>
-    <script src="i18n.js?v=20261126-3"></script>
-    <script src="script.js?v=20261126-1"></script>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" class="w-4 h-4" loading="lazy" />
+                  <span>Tailwind CSS</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Backend -->
+            <div class="tech-group glow-card rounded-2xl p-6 space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="p-2.5 rounded-xl bg-primary/15 text-primary">
+                  <i data-lucide="server" class="w-5 h-5"></i>
+                </span>
+                <h3 class="font-display font-semibold text-lg" data-i18n="tech.be">Backend</h3>
+              </div>
+              <ul class="space-y-3 text-sm text-muted">
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/openjdk/FFFFFF" alt="Java" class="w-4 h-4" loading="lazy" />
+                  <span>Java <span class="text-xs text-primary/80" data-i18n="tech.studying">(Estudando)</span></span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Ferramentas -->
+            <div class="tech-group glow-card rounded-2xl p-6 space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="p-2.5 rounded-xl bg-primary/15 text-primary">
+                  <i data-lucide="wrench" class="w-5 h-5"></i>
+                </span>
+                <h3 class="font-display font-semibold text-lg" data-i18n="tech.tools">Ferramentas</h3>
+              </div>
+              <ul class="space-y-3 text-sm text-muted">
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" class="w-4 h-4" loading="lazy" />
+                  <span>Git &amp; GitHub</span>
+                </li>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <img src="https://cdn.simpleicons.org/cloudflarepages/F38020" alt="Cloudflare Pages" class="w-4 h-4" loading="lazy" />
+                  <span>Cloudflare Pages</span>
+                </li>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <i data-lucide="file-code-2" class="w-4 h-4 text-primary"></i>
+                  <span>Pages CMS</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Design -->
+            <div class="tech-group glow-card rounded-2xl p-6 space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="p-2.5 rounded-xl bg-primary/15 text-primary">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </span>
+                <h3 class="font-display font-semibold text-lg" data-i18n="tech.design">Design</h3>
+              </div>
+              <ul class="space-y-3 text-sm text-muted">
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <i data-lucide="pen-tool" class="w-4 h-4 text-primary"></i>
+                  <span>UI/UX Design</span>
+                </li>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <i data-lucide="smartphone" class="w-4 h-4 text-primary"></i>
+                  <span data-i18n="tech.resp">Interfaces Responsivas</span>
+                </li>
+                <li class="tech-item flex items-center gap-3 hover:text-text transition-colors">
+                  <i data-lucide="accessibility" class="w-4 h-4 text-primary"></i>
+                  <span data-i18n="tech.a11y">Acessibilidade</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FORMAÇÃO E EXPERIÊNCIA -->
+      <section id="formacao" class="py-24 sm:py-32 border-t border-white/5" aria-label="Formação e Experiência">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="mb-14 reveal-block">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-2" data-i18n="tl.eyebrow">
+              Trajetória
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight" data-i18n="tl.title">
+              Formação e Experiência
+            </h2>
+          </div>
+
+          <div class="relative pl-8 sm:pl-10 space-y-10">
+            <!-- Linha vertical animada -->
+            <div class="timeline-line absolute left-2.5 sm:left-3 top-2 bottom-2 w-px bg-gradient-to-b from-primary via-primary to-transparent origin-top"></div>
+
+            <div class="timeline-item relative glow-card rounded-2xl p-6">
+              <span class="absolute -left-[29px] sm:-left-[34px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-bg"></span>
+              <span class="text-xs font-mono text-primary" data-i18n="tl.1.tag">Graduação</span>
+              <h3 class="font-display text-lg font-bold text-text mt-1" data-i18n="tl.1.t">
+                Engenharia de Software
+              </h3>
+              <p class="text-sm text-muted mt-2" data-i18n="tl.1.d">
+                Cursando graduação em Engenharia de Software, construindo a base sólida em algoritmos, lógica e
+                arquitetura de aplicações.
+              </p>
+            </div>
+
+            <div class="timeline-item relative glow-card rounded-2xl p-6">
+              <span class="absolute -left-[29px] sm:-left-[34px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-bg"></span>
+              <span class="text-xs font-mono text-primary" data-i18n="tl.2.tag">Projetos Reais</span>
+              <h3 class="font-display text-lg font-bold text-text mt-1" data-i18n="tl.2.t">
+                Desenvolvimento Web &amp; Freelance
+              </h3>
+              <p class="text-sm text-muted mt-2" data-i18n="tl.2.d">
+                Desenvolvimento de projetos práticos e entregas reais como Café Brasa e TEME - Discipulado Virtual,
+                unindo HTML, CSS, JavaScript, Node.js e Cloudflare Pages.
+              </p>
+            </div>
+
+            <div class="timeline-item relative glow-card rounded-2xl p-6">
+              <span class="absolute -left-[29px] sm:-left-[34px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-bg"></span>
+              <span class="text-xs font-mono text-primary" data-i18n="tl.3.tag">Evolução Contínua</span>
+              <h3 class="font-display text-lg font-bold text-text mt-1" data-i18n="tl.3.t">
+                Back-end com Java &amp; Próximo Passo
+              </h3>
+              <p class="text-sm text-muted mt-2" data-i18n="tl.3.d">
+                Aprofundando estudos em Java e fundamentos de back-end, em busca de oportunidades como desenvolvedor
+                júnior e novos projetos freelance.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CONTATO -->
+      <section id="contato" class="py-24 sm:py-32 border-t border-white/5" aria-label="Contato">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="max-w-2xl mb-12 reveal-block">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-2" data-i18n="contact.eyebrow">
+              Vamos conversar
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-4" data-i18n="contact.title">
+              Contato
+            </h2>
+            <p class="text-base text-muted leading-relaxed" data-i18n="contact.text">
+              Aberto a oportunidades como desenvolvedor júnior e projetos freelance. Escolha o canal que preferir e
+              vamos construir algo juntos.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <a
+              href="https://github.com/Nikao19"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card glow-card rounded-2xl p-6 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <i data-lucide="github" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              </div>
+              <h3 class="font-display font-semibold text-base text-text">GitHub</h3>
+              <p class="text-xs text-muted mt-1">@Nikao19</p>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/nicolasalexandresilva/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card glow-card rounded-2xl p-6 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <i data-lucide="linkedin" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              </div>
+              <h3 class="font-display font-semibold text-base text-text">LinkedIn</h3>
+              <p class="text-xs text-muted mt-1">/in/nicolasalexandresilva</p>
+            </a>
+
+            <a
+              href="https://www.instagram.com/nicolasalexandre.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card glow-card rounded-2xl p-6 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <i data-lucide="instagram" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              </div>
+              <h3 class="font-display font-semibold text-base text-text">Instagram</h3>
+              <p class="text-xs text-muted mt-1">@nicolasalexandre.dev</p>
+            </a>
+
+            <a
+              href="mailto:nicolas.alexandre.dev.pro@gmail.com"
+              class="contact-card glow-card rounded-2xl p-6 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <i data-lucide="mail" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              </div>
+              <h3 class="font-display font-semibold text-base text-text" data-i18n="contact.email">E-mail</h3>
+              <p class="text-xs text-muted mt-1 truncate">nicolas.alexandre.dev.pro@gmail.com</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative z-10 border-t border-white/5 py-8">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+        <p data-i18n="footer">© 2026 Nicolas Alexandre. Todos os direitos reservados.</p>
+        <p class="font-mono text-muted/70">NA // Portfolio v2.0</p>
+      </div>
+    </footer>
+
+    <!-- Bibliotecas via CDN (ES Modules / UMD leves) -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js" defer></script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>
