@@ -4,7 +4,7 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        bg: "#080B12",
+        bg: "#000000",
         surface: "#111827",
         primary: "#0e62e8",
         secundary: "#d70742",

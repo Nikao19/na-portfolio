@@ -14,7 +14,7 @@
       property="og:description"
       content="Projetos web, tecnologias, formação e contato profissional de Nicolas Alexandre."
     />
-    <meta name="theme-color" content="#080B12" />
+    <meta name="theme-color" content="#000000" />
     <link rel="icon" href="icons/n.png" type="image/png" />
 
     <!-- Google Fonts: Space Grotesk & Inter -->
@@ -29,9 +29,6 @@
     <link rel="stylesheet" href="dist/styles.css" />
   </head>
   <body class="bg-bg text-text antialiased selection:bg-primary/30 selection:text-text">
-    <!-- Background grid discreto -->
-    <div class="fixed inset-0 tech-grid pointer-events-none z-0" aria-hidden="true"></div>
-    <div class="fixed inset-0 hero-glow pointer-events-none z-0" aria-hidden="true"></div>
 
     <!-- Skip link -->
     <a
@@ -485,12 +482,12 @@
 
       <!-- 6. CONTATO -->
       <section id="contato" class="py-24 sm:py-32 border-t border-white/5" aria-label="Contato">
-        <div class="max-w-6xl mx-auto px-6">
-          <div class="max-w-2xl mb-12 reveal-block">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-4 reveal-block">
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-2" data-i18n="contact.eyebrow">
               Vamos conversar
             </p>
-            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-4" data-i18n="contact.title">
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight" data-i18n="contact.title">
               Contato
             </h2>
             <p class="text-base text-muted leading-relaxed" data-i18n="contact.text">
@@ -499,59 +496,66 @@
             </p>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="lg:col-span-7 border-t border-white/10">
             <a
               href="https://github.com/Nikao19"
               target="_blank"
               rel="noopener noreferrer"
-              class="contact-card glow-card rounded-2xl p-6 group"
+              class="contact-card group flex items-center justify-between py-5 border-b border-white/10 hover:border-primary/60 transition-colors"
             >
-              <div class="flex items-center justify-between mb-4">
-                <i data-lucide="github" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              <div>
+                <span class="font-display font-medium text-base text-text group-hover:text-primary transition-colors">
+                  GitHub
+                </span>
+                <p class="text-xs text-muted mt-0.5">@Nikao19</p>
               </div>
-              <h3 class="font-display font-semibold text-base text-text">GitHub</h3>
-              <p class="text-xs text-muted mt-1">@Nikao19</p>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
             </a>
 
             <a
               href="https://www.linkedin.com/in/nicolasalexandresilva/"
               target="_blank"
               rel="noopener noreferrer"
-              class="contact-card glow-card rounded-2xl p-6 group"
+              class="contact-card group flex items-center justify-between py-5 border-b border-white/10 hover:border-primary/60 transition-colors"
             >
-              <div class="flex items-center justify-between mb-4">
-                <i data-lucide="linkedin" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              <div>
+                <span class="font-display font-medium text-base text-text group-hover:text-primary transition-colors">
+                  LinkedIn
+                </span>
+                <p class="text-xs text-muted mt-0.5">/in/nicolasalexandresilva</p>
               </div>
-              <h3 class="font-display font-semibold text-base text-text">LinkedIn</h3>
-              <p class="text-xs text-muted mt-1">/in/nicolasalexandresilva</p>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
             </a>
 
             <a
               href="https://www.instagram.com/nicolasalexandre.dev/"
               target="_blank"
               rel="noopener noreferrer"
-              class="contact-card glow-card rounded-2xl p-6 group"
+              class="contact-card group flex items-center justify-between py-5 border-b border-white/10 hover:border-primary/60 transition-colors"
             >
-              <div class="flex items-center justify-between mb-4">
-                <i data-lucide="instagram" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              <div>
+                <span class="font-display font-medium text-base text-text group-hover:text-primary transition-colors">
+                  Instagram
+                </span>
+                <p class="text-xs text-muted mt-0.5">@nicolasalexandre.dev</p>
               </div>
-              <h3 class="font-display font-semibold text-base text-text">Instagram</h3>
-              <p class="text-xs text-muted mt-1">@nicolasalexandre.dev</p>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
             </a>
 
             <a
               href="mailto:nicolas.alexandre.dev.pro@gmail.com"
-              class="contact-card glow-card rounded-2xl p-6 group"
+              class="contact-card group flex items-center justify-between py-5 border-b border-white/10 hover:border-primary/60 transition-colors"
             >
-              <div class="flex items-center justify-between mb-4">
-                <i data-lucide="mail" class="w-6 h-6 text-text group-hover:text-primary transition-colors"></i>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors"></i>
+              <div class="min-w-0 pr-4">
+                <span
+                  class="font-display font-medium text-base text-text group-hover:text-primary transition-colors"
+                  data-i18n="contact.email"
+                >
+                  E-mail
+                </span>
+                <p class="text-xs text-muted mt-0.5 truncate">nicolas.alexandre.dev.pro@gmail.com</p>
               </div>
-              <h3 class="font-display font-semibold text-base text-text" data-i18n="contact.email">E-mail</h3>
-              <p class="text-xs text-muted mt-1 truncate">nicolas.alexandre.dev.pro@gmail.com</p>
+              <i data-lucide="arrow-up-right" class="w-4 h-4 text-muted group-hover:text-primary transition-colors shrink-0"></i>
             </a>
           </div>
         </div>
@@ -561,7 +565,6 @@
     <footer class="relative z-10 border-t border-white/5 py-8">
       <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
         <p data-i18n="footer">© 2026 Nicolas Alexandre. Todos os direitos reservados.</p>
-        <p class="font-mono text-muted/70">NA // Portfolio v2.0</p>
       </div>
     </footer>
 
